@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviços e Pacotes | AquaAuto Detailing</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Aqua<span>Auto</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">☰</button>
+      <nav id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="produtos.html" class="active">Serviços & Pacotes</a></li>
+          <li><a href="contato.html">Contato & Agendamento</a></li>
+          <li><a href="admin.html" class="btn-admin-nav">Painel Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Seção de Produtos e Serviços -->
+  <main class="container section-padding">
+    <h2>Catálogo de Serviços Automotivos</h2>
+    <p class="section-subtitle">Confira nossos pacotes de lavagem, detalhamento e higienização para o seu veículo.</p>
+
+    <!-- Filtro de Categorias -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-category="todos">Todos</button>
+      <button class="filter-btn" data-category="expressa">Expressa</button>
+      <button class="filter-btn" data-category="detalhada">Detalhamento</button>
+      <button class="filter-btn" data-category="higienizacao">Higienização</button>
+    </div>
+
+    <!-- Grid de Serviços -->
+    <div class="products-grid" id="productsGrid">
+      <!-- Renderizado via JavaScript -->
+    </div>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container footer-container">
+      <p>&copy; 2026 AquaAuto Detailing. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/crud-app.js"></script>
+</body>
+</html>

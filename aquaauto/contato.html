@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato & Agendamento | AquaAuto Detailing</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Aqua<span>Auto</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">☰</button>
+      <nav id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="produtos.html">Serviços & Pacotes</a></li>
+          <li><a href="contato.html" class="active">Contato & Agendamento</a></li>
+          <li><a href="admin.html" class="btn-admin-nav">Painel Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Formulário de Contato e Agendamento -->
+  <main class="container section-padding">
+    <div class="form-wrapper">
+      <h2>Agendamento Online e Orçamento</h2>
+      <p>Preencha os dados abaixo para simular o valor e agendar seu horário.</p>
+
+      <div id="formFeedback" class="feedback-msg"></div>
+
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Nome Completo *</label>
+          <input type="text" id="fullName" placeholder="Ex: João da Silva" required>
+          <span class="error-msg" id="errName">Digite seu nome completo (mínimo 3 caracteres).</span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" placeholder="nome@exemplo.com" required>
+          <span class="error-msg" id="errEmail">Digite um endereço de e-mail válido.</span>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Telefone / WhatsApp *</label>
+            <input type="tel" id="phone" placeholder="(11) 99999-9999" required>
+            <span class="error-msg" id="errPhone">Informe um telefone válido com DDD.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="licensePlate">Placa do Veículo *</label>
+            <input type="text" id="licensePlate" placeholder="ABC1D23 ou ABC1234" maxlength="7" required>
+            <span class="error-msg" id="errPlate">Placa em formato inválido (ex: ABC1D23).</span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="vehicleSize">Porte do Veículo *</label>
+            <select id="vehicleSize" required>
+              <option value="">Selecione o porte...</option>
+              <option value="hatch">Pequeno / Hatch (Preço Base)</option>
+              <option value="sedan">Médio / Sedan (+15%)</option>
+              <option value="suv">Grande / SUV / Pick-up (+30%)</option>
+            </select>
+            <span class="error-msg" id="errSize">Selecione o porte do veículo.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="serviceSelect">Serviço Desejado *</label>
+            <select id="serviceSelect" required>
+              <option value="">Selecione o serviço...</option>
+              <option value="expressa" data-price="45">Lavagem Simples / Expressa (R$ 45,00)</option>
+              <option value="completa" data-price="95">Lavagem Completa com Cera (R$ 95,00)</option>
+              <option value="higienizacao" data-price="250">Higienização Interna Profunda (R$ 250,00)</option>
+              <option value="polimento" data-price="320">Polimento Comercial & Cera (R$ 320,00)</option>
+              <option value="motor" data-price="120">Lavagem de Motor & Oxisanitização (R$ 120,00)</option>
+            </select>
+            <span class="error-msg" id="errService">Selecione um serviço.</span>
+          </div>
+        </div>
+
+        <!-- Preço Estimado Calculado Dinamicamente -->
+        <div id="priceEstimateBox" class="estimate-box" style="display: none;">
+          <span>Valor Estimado do Orçamento:</span>
+          <h3 id="estimatedPriceVal">R$ 0,00</h3>
+        </div>
+
+        <div class="form-group" style="margin-top: 15px;">
+          <label for="appointmentDate">Data do Agendamento *</label>
+          <input type="date" id="appointmentDate" required>
+          <span class="error-msg" id="errDate">Selecione uma data válida (a partir de hoje).</span>
+        </div>
+
+        <div class="form-group">
+          <label for="comments">Observações Adicionais</label>
+          <textarea id="comments" rows="3" placeholder="Algum cuidado específico com o veículo?"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Confirmar Agendamento</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container footer-container">
+      <p>&copy; 2026 AquaAuto Detailing. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
